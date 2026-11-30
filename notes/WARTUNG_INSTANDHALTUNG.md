@@ -42,7 +42,7 @@ DocuWare, gültige Ablage ist DocuWare) und den Excel-Formularen im Root von
 
 | Dok. | Liste Rev. Q | Fassung auf N:\ | Ergebnis |
 |---|---|---|---|
-| IMH 6 | N, 16.11.2026 | PDF N, 16.11.2026, 11 S. | Enthält die Freigabefassung (6.2.6, 6.3.5, 6.8), trägt aber Buchstabe N, im Repo heißt sie Vers. O. Keine Aussage zu Wartung/Instandhaltung. |
+| IMH 6 | N, 16.11.2026 | PDF N, 16.11.2026, 11 S. | Text wortgleich mit der Repo-Fassung O; bei der Veröffentlichung wurde die Version nicht hochgezählt. Gültig ist Vers. N vom 16.11.2026, die nächste Revision wird O. Keine Aussage zu Wartung/Instandhaltung. |
 | IMH 7 | S, 04.11.2026 | PDF S, 04.11.2026, 16 S. | Neuer als die bisher geprüfte Vers. O (SharePoint-Liste nannte Q). Befunde neu geprüft, siehe unten. |
 | 6A-32-1 | C, 17.09.2019 | PDF C, 17.09.2019 | stimmt |
 | 6P-32-1b | B, 04.01.2003 | PDF B, 04.01.2003 | stimmt |
