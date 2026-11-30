@@ -28,3 +28,14 @@ unter Kap. 6.3 (Nummer vergibt QMB, 6V-3-1 laut Liste frei); ersetzt 6A-32-1,
 
 Datenschutz: Konkrete Listen kritischer Anlagen und Schwachstellen ins private
 Repo Kienbacher-intern, nicht hierher.
+
+## Nächster Schritt (Übergabe an lokale Sitzung, 30.11.2026)
+
+1. Gültige Dokumentenliste im Root von `N:\QM-Dokumente` lesen und die Versionen
+   abgleichen: IMH 6, IMH 7 (laut SharePoint-Liste Vers. Q), 6A-32-1,
+   6P-32-1b/c/e, 6F-32-1/-3/-5, 8A-62-2, 7A-57-1.
+2. Die gültigen Fassungen dieser Dokumente von N:\ als Ausgangsfassungen nach
+   `source/` legen (nur Dokumente ohne Personaldaten; 6F-32-5 ist gesperrt,
+   vorher Inhalt prüfen).
+3. Vom Nutzer klären lassen, was sich am Prozess konkret ändert, dann die neue
+   VA „Instandhaltung von Maschinen, Anlagen und Infrastruktur“ entwerfen.
