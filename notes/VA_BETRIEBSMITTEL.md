@@ -19,7 +19,7 @@ Status je Abschnitt: ⬜ offen · 🔶 in Klärung · ✅ abgestimmt
 | Abschnitt | Status | Inhalt, Bestand, offene Fragen |
 |---|---|---|
 | Ziel | ⬜ | Betriebsmittel stehen in geforderter Menge und Qualität betriebsbereit zur Verfügung. Bestand: 7V-5-2 7.5.1, 6A-32-1. |
-| Geltungsbereich | ✅ | Abgestimmt am 02.12.2026. **Standorte:** Pfarrkirchen und Losenstein; Besonderheiten eines Standorts werden im Text benannt. **Betriebsmittel:** (1) Spritzgussmaschinen mit Peripherie (Trockner, Temperier-, Förder- und Vakuumgeräte, Roboter und Handlinggeräte); (2) Anlagen, Vorrichtungen und Fertigungshilfsmittel in Montage und Endfertigung; (3) Infrastruktur (Gebäude, Druckluft, Kühlwasser, Strom, Heizung und Klima, Krane, Stapler); (4) Maschinen des Werkzeugbaus; (5) Spritzgusswerkzeuge. **Ausgenommen:** Prüf- und Messmittel (Q-Bereich, IMH 7 Kap. 7.6, 7P-61-x); neue Werkzeuge bis zur Abnahme (Serienvorbereitung, Projekt-/Produkttechnik). |
+| Geltungsbereich | ✅ | Abgestimmt am 02.12.2026. **Standorte:** Pfarrkirchen und Losenstein; Besonderheiten eines Standorts werden im Text benannt. **Betriebsmittel:** (1) Spritzgussmaschinen mit Peripherie (Trockner, Temperier-, Förder- und Vakuumgeräte, Roboter und Handlinggeräte); (2) Anlagen, Vorrichtungen und Fertigungshilfsmittel in Montage und Endfertigung; (3) Infrastruktur (Gebäude, Druckluft, Kühlwasser, Strom, Heizung und Klima, Krane, Stapler); (4) Maschinen des Werkzeugbaus; (5) Spritzgusswerkzeuge; (6) Bürogeräte (Pflichtprüfungen, ergänzt am 02.12.2026). **Ausgenommen:** Prüf- und Messmittel (Q-Bereich, IMH 7 Kap. 7.6, 7P-61-x); neue Werkzeuge bis zur Abnahme (Serienvorbereitung, Projekt-/Produkttechnik); Brandschutzeinrichtungen (Brandschutzbeauftragter); IT-Geräte (externer IT-Dienstleister). |
 | Verantwortung und Befugnisse | ⬜ | Verweis auf die Rollen der 7V-5-1: Teamleitung Instandhaltung, Teamleitung Werkzeugbau, Produktionsleiter, Produktionsplanung und -steuerung, Automatisierung, Einsteller/Rüster, Teamleitungen Hauptprozess (Meldung über die Aufgabenliste). |
 
 ## Teil A – Alle Betriebsmittel
@@ -41,13 +41,13 @@ Status je Abschnitt: ⬜ offen · 🔶 in Klärung · ✅ abgestimmt
 
 | Abschnitt | Norm | Bestand | Offene Fragen |
 |---|---|---|---|
-| B1 Gesetzliche und interne Pflichtprüfungen | AM-VO u. a.; Aufzeichnung 15 Jahre in DocuWare | 6F-32-5 (gesperrt); IMH 7 Vers. S (Instandhaltung zuständig, „Liste Prüfpflichten Übersicht 6F-32-5“); IMH 6 laut IMS-Graph (Produktionsleiter führt die „Liste der prüfpflichtigen Anlagen“, Widerspruch zu IMH 7); `INSTANDHALTUNG.md` (Prüfstellen beauftragen) | 🔶 Vorschlag siehe unten. |
+| B1 Gesetzliche und interne Pflichtprüfungen | AM-VO u. a.; Aufzeichnung 15 Jahre in DocuWare | 6F-32-5 (gesperrt); IMH 7 Vers. S (Instandhaltung zuständig, „Liste Prüfpflichten Übersicht 6F-32-5“); IMH 6 Vers. N Kap. 6.6 (Produktionsleiter hält die „Liste der prüfpflichtigen Anlagen“ aktuell, Leitung Instandhaltung führt durch); `INSTANDHALTUNG.md` (Prüfstellen beauftragen) | 🔶 Vorschlag siehe unten. |
 | B2 Sicherheitseinrichtungen | ASchG, AM-VO | 6A-32-1 Punkt 3 (jährlich, Übersicht 6F-32-5) | Im Vorschlag zu B1 als interne Pflichtprüfung enthalten. |
 | B3 Sensoren an Maschinen | ISO 7.1.5; IATF 7.1.5.2.1, 7.1.5.3.2 | nicht geregelt | Welche Sensoren sind qualitätsrelevant? Schnittstelle zu den Prüfmitteln. |
 | B4 Infrastruktur, Fremdfirmen, Notfall | ISO 7.1.3; IATF 6.1.2.3 | `INSTANDHALTUNG.md` (Klima, Heizung über Fremdfirmen); IMH 6 Kap. 6.3.2 (Notfallpläne) | Welche Gewerke? Verweis auf Notfallpläne genügt? |
 | B5 Automatisierte Anlagen | – | `INSTANDHALTUNG.md` Themenblock 2 (Abgrenzung zu Automatisierung) | – |
 
-### B1 Gesetzliche und interne Pflichtprüfungen – Vorschlag (02.12.2026, offen)
+### B1 Gesetzliche und interne Pflichtprüfungen – Vorschlag (02.12.2026, teilweise festgelegt)
 
 Ausgangspunkt: Alexander will grundsätzlich nur FOSS. Offen waren die
 gesetzlich vorgeschriebenen wiederkehrenden Prüfungen (z. B.
@@ -85,14 +85,24 @@ Prüfstellen, und der Nachweis muss aufbewahrt werden.
 8. **Interne Pflichtprüfungen** wie die jährliche Kontrolle der
    Sicherheitseinrichtungen (bisher 6A-32-1 Punkt 3) laufen im selben Ablauf.
 
+Festgelegt (02.12.2026, Alexander):
+- **Zuständigkeit:** Teamleitung Instandhaltung. Damit wird der Widerspruch
+  zwischen IMH 6 und IMH 7 aufgelöst. IMH 6 Vers. N Kap. 6.6 sagt heute: Der
+  Produktionsleiter hält die „Liste der prüfpflichtigen Anlagen“ aktuell, die
+  Leitung Instandhaltung führt durch.
+- **Abgrenzung:** Bürogeräte gehören in den Ablauf (Instandhaltung).
+  Brandschutzeinrichtungen gehören zum Brandschutzbeauftragten, IT-Geräte zum
+  externen IT-Dienstleister. Die VA verweist für diese beiden nur auf die
+  Zuständigen.
+
 Offen:
-- Zuständigkeit: Vorschlag Teamleitung Instandhaltung (Objekte, Termine,
-  Beauftragung), Produktionsleiter überwacht. Widerspruch IMH 6/IMH 7 damit
-  auflösen.
-- Abgrenzung: Gehören Brandschutzeinrichtungen, PSA gegen Absturz,
-  Firmenfahrzeuge sowie Büro- und IT-Geräte auch in diesen Ablauf, oder
-  bleiben sie bei ihren bisherigen Verantwortlichen?
+- Ablauf 1–8 ist noch nicht ausdrücklich bestätigt.
+- PSA gegen Absturz und Firmenfahrzeuge: In den Ablauf aufnehmen oder bei den
+  bisherigen Verantwortlichen lassen?
 - Standort Losenstein: eigene FOSS-Firma (LOSEN), Objekte dort getrennt.
+- Aus IMH 6 Kap. 6.6 übernehmen: Neue prüfpflichtige Anlagen werden sofort mit
+  der ersten Fälligkeit aufgenommen. Nicht übernehmen: „mindestens 1 x / Jahr“
+  für alle Prüfungen, denn die Frist ergibt sich aus der jeweiligen Vorschrift.
 
 ## Teil C – Werkzeuge
 
@@ -118,6 +128,8 @@ LCST/Betriebsmittelstatus, OBJE, Aufgabenliste.
 
 - Ersetzt: 6A-32-1, 6P-32-1b/c/e, 6F-32-1, 6F-32-3, 6F-32-5 (soweit FOSS
   ablöst), 7V-5-2 (Instandhaltungsteil; Neuwerkzeuge in die Serienvorbereitung)
-- Verweis anpassen: IMH 6 Kap. 6.3 (nächste Revision O), IMH 7 Kap. 7.5.1.5
-  (nächste Revision T), 7V-5-1
+- Verweis anpassen: IMH 6 Kap. 6.3 und Kap. 6.6 (nächste Revision O). In
+  Kap. 6.6 führt künftig die Instandhaltung die prüfpflichtigen Anlagen in
+  FOSS, nicht mehr der Produktionsleiter. Die Frist „mindestens 1 x / Jahr“
+  entfällt. IMH 7 Kap. 7.5.1.5 (nächste Revision T), 7V-5-1
 - Prüfen: 8A-62-2, 7A-51-6, 7A-57-1
