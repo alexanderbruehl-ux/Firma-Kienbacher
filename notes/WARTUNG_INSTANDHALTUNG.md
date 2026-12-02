@@ -24,8 +24,8 @@ für Maschinen „an den Werkzeugbau“, MTTR als Planerfüllung beschrieben.
 IMH 7: gültig ist Vers. S (04.11.2026); die Befunde gelten auch dort (geprüft
 30.11.2026, siehe unten).
 
-Vorschlag (Stand 30.11.2026, erweitert am 02.12.2026, siehe Abschnitt
-„Werkzeuge und 7V-5-2“): eine neue VA für die Bereitstellung und
+Festlegung (Vorschlag vom 30.11.2026, am 02.12.2026 erweitert und bestätigt,
+siehe Abschnitt „Werkzeuge und 7V-5-2“ und `VA_BETRIEBSMITTEL.md`): eine neue VA für die Bereitstellung und
 Instandhaltung aller Betriebsmittel, also Maschinen, Anlagen, Infrastruktur und
 Werkzeuge. Die Nummer vergibt der QMB. Sie ersetzt 6A-32-1, 6P-32-1b/c/e,
 6F-32-1/-3/-5 und den Instandhaltungsteil der 7V-5-2. IMH 6 Kap. 6.3 und
@@ -130,7 +130,8 @@ und h) von 8.5.1.5 zu, alle mit K 0,55–0,65 (KI-Vorschläge, ungeprüft). Dazu
 kommen veraltete Rollen (AV, SF, Gruppenleiter, GLWZB) und die doppelte
 Nummer 7.5.4.3.
 
-**Folge (Vorschlag):**
+**Festlegung (02.12.2026, von Alexander bestätigt: „Ja, so schneiden“).**
+Die Gliederung und der Arbeitsstand stehen in `VA_BETRIEBSMITTEL.md`.
 - Gemeinsame VA mit drei Teilen: (1) für alle Betriebsmittel: Stammdaten in
   FOSS, kritische Einrichtungen, Ersatzteile, Ressourcen, Verpackung/Erhaltung,
   CSR, Ziele und Kennzahlen mit Managementbewertung, vorbeugende und
@@ -152,5 +153,6 @@ Nummer 7.5.4.3.
    ungültigen Fassung und die Excel-Formulare 6F-32-1/-3. Bearbeitbare
    Fassungen aus DocuWare oder SharePoint „QMH - gültige Version WORD“ holen;
    IMH 7 dort in Vers. S suchen (bisher lag dort nur Vers. O).
-3. Vom Nutzer klären lassen, was sich am Prozess konkret ändert, dann die neue
-   VA „Instandhaltung von Maschinen, Anlagen und Infrastruktur“ entwerfen.
+3. Mit Alexander Punkt für Punkt klären, was sich am Prozess konkret ändert,
+   dann die gemeinsame VA für Betriebsmittel entwerfen. Gliederung, Bestand und
+   offene Fragen je Abschnitt stehen in `VA_BETRIEBSMITTEL.md`.
