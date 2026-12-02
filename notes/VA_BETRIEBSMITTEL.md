@@ -26,8 +26,8 @@ Status je Abschnitt: ⬜ offen · 🔶 in Klärung · ✅ abgestimmt
 
 | Abschnitt | Norm | Bestand | Offene Fragen |
 |---|---|---|---|
-| A1 Betriebsmittel erfassen, kritische Einrichtungen ermitteln | 8.5.1.5 a); ISO 7.1.3; 6.1.2.3 | 7A-57-1 (Anlage in FOSS OBJE/BTRM spätestens bei Beauftragung); 6F-32-1, 6F-32-3; `INSTANDHALTUNG.md` (Objektstammdaten mit Wartungszyklen) | Nach welchen Kriterien gilt eine Einrichtung als kritisch? Lösen FOSS-Stammdaten 6F-32-1/-3 ab? |
-| A2 Vorbeugende Instandhaltung, Wartungsplan | 8.5.1.5 h), j) | IMH 7 Kap. 7.5.1.5; 6A-32-1 (14-tägig, monatlich, vierteljährlich, jährlich; Heft); 6P-32-1b/c/e (Pläne); Sperre über LCST/Betriebsmittelstatus | Dokumentation künftig nur in FOSS (statt Heft und OneNote)? Wer stimmt den Wartungstermin mit der Produktionsplanung und -steuerung ab? Jährliche Revision der Spritzgussmaschinen beibehalten? |
+| A1 Betriebsmittel erfassen, kritische Einrichtungen ermitteln | 8.5.1.5 a); ISO 7.1.3; 6.1.2.3 | 7A-57-1 (Anlage in FOSS OBJE/BTRM spätestens bei Beauftragung); 6F-32-1, 6F-32-3; `INSTANDHALTUNG.md` (Objektstammdaten mit Wartungszyklen) | **Festgelegt 02.12.2026:** Betriebsmittel werden nur in FOSS geführt; 6F-32-1 und 6F-32-3 entfallen. Offen: Nach welchen Kriterien gilt eine Einrichtung als kritisch? |
+| A2 Vorbeugende Instandhaltung, Wartungsplan | 8.5.1.5 h), j) | IMH 7 Kap. 7.5.1.5; 6A-32-1 (14-tägig, monatlich, vierteljährlich, jährlich; Heft); 6P-32-1b/c/e (Pläne); Sperre über LCST/Betriebsmittelstatus | **Festgelegt 02.12.2026:** Wartungsplan und Wartungsnachweis grundsätzlich nur in FOSS. Heft (6A-32-1), OneNote (IMH 7) und 6P-32-1b/c/e entfallen. Offen: Wer stimmt den Wartungstermin mit der Produktionsplanung und -steuerung ab? Jährliche Revision der Spritzgussmaschinen beibehalten? |
 | A3 Vorausschauende Instandhaltung | 8.5.1.5 i) | 6A-32-1 (Hydraulik-Ölanalyse jährlich) | Welche zustandsbasierten Verfahren gibt es heute (Ölanalyse, Sensorik, Maschinendaten)? |
 | A4 Störung, Reparatur | 8.5.1.5 c); 8.5.1.6 a) | Aufgabenliste im Kienformation-Center (`FUEHRUNG_UNTERSTUETZUNGSPROZESSE.md` B); IMH 7 (Auslösung durch den Produktionsleiter); 7V-5-2 (IH-Antrag → IHP-Auftrag im FOSS) | Wer löst Aufträge aus: Teamleitungen über die Aufgabenliste oder der Produktionsleiter? Wird der IH-Antrag im FOSS noch genutzt? Wann Hersteller oder Fremdfirma? |
 | A5 Freigabe nach Eingriff | 8.5.1.4 | IMH 7 Kap. 7.5.1.4 und IMH 6 Kap. 6.3.2 (4-Augen, Erststückfreigabe) | Nach welchen Eingriffen ist eine Erststückfreigabe nötig? Wer gibt frei? |
@@ -41,11 +41,58 @@ Status je Abschnitt: ⬜ offen · 🔶 in Klärung · ✅ abgestimmt
 
 | Abschnitt | Norm | Bestand | Offene Fragen |
 |---|---|---|---|
-| B1 Gesetzliche Prüfungen | AM-VO u. a.; Aufzeichnung 15 Jahre in DocuWare | 6F-32-5 (gesperrt); IMH 7 („Liste Prüfpflichten Übersicht 6F-32-5“); `INSTANDHALTUNG.md` (Prüfstellen beauftragen) | Wo wird die Liste prüfpflichtiger Einrichtungen künftig geführt? 6F-32-5 doppelt in der Dokumentenliste klären. |
-| B2 Sicherheitseinrichtungen | ASchG, AM-VO | 6A-32-1 Punkt 3 (jährlich, Übersicht 6F-32-5) | Gilt das nur für Spritzgussmaschinen? |
+| B1 Gesetzliche und interne Pflichtprüfungen | AM-VO u. a.; Aufzeichnung 15 Jahre in DocuWare | 6F-32-5 (gesperrt); IMH 7 Vers. S (Instandhaltung zuständig, „Liste Prüfpflichten Übersicht 6F-32-5“); IMH 6 laut IMS-Graph (Produktionsleiter führt die „Liste der prüfpflichtigen Anlagen“, Widerspruch zu IMH 7); `INSTANDHALTUNG.md` (Prüfstellen beauftragen) | 🔶 Vorschlag siehe unten. |
+| B2 Sicherheitseinrichtungen | ASchG, AM-VO | 6A-32-1 Punkt 3 (jährlich, Übersicht 6F-32-5) | Im Vorschlag zu B1 als interne Pflichtprüfung enthalten. |
 | B3 Sensoren an Maschinen | ISO 7.1.5; IATF 7.1.5.2.1, 7.1.5.3.2 | nicht geregelt | Welche Sensoren sind qualitätsrelevant? Schnittstelle zu den Prüfmitteln. |
 | B4 Infrastruktur, Fremdfirmen, Notfall | ISO 7.1.3; IATF 6.1.2.3 | `INSTANDHALTUNG.md` (Klima, Heizung über Fremdfirmen); IMH 6 Kap. 6.3.2 (Notfallpläne) | Welche Gewerke? Verweis auf Notfallpläne genügt? |
 | B5 Automatisierte Anlagen | – | `INSTANDHALTUNG.md` Themenblock 2 (Abgrenzung zu Automatisierung) | – |
+
+### B1 Gesetzliche und interne Pflichtprüfungen – Vorschlag (02.12.2026, offen)
+
+Ausgangspunkt: Alexander will grundsätzlich nur FOSS. Offen waren die
+gesetzlich vorgeschriebenen wiederkehrenden Prüfungen (z. B.
+Elektro-Kleingeräte, Stapler, Krane, Anschlagmittel). FOSS kann das
+grundsätzlich.
+
+Vorschlag: Diese Prüfungen laufen ebenfalls in FOSS, als eigene Prüfart am
+Objekt und im selben Ablauf wie die Wartung. Es gibt drei Unterschiede: Die
+Frist kommt aus der Vorschrift, prüfen dürfen nur berechtigte Personen oder
+Prüfstellen, und der Nachweis muss aufbewahrt werden.
+
+1. **Erfassen:** Jedes prüfpflichtige Betriebsmittel ist ein Objekt in FOSS mit
+   Prüfart (gesetzlich oder intern), Rechtsgrundlage und Frist. Kleinteile in
+   großer Zahl (Anschlagmittel, Elektro-Kleingeräte, Leitern) werden als
+   Sammelobjekt je Gruppe und Bereich geführt. Jedes Stück trägt eine Nummer
+   und eine Prüfplakette, der Einzelnachweis steht im Prüfbericht.
+2. **Fälligkeit:** FOSS meldet die Prüfung vor dem Termin wie einen
+   Wartungszyklus. Die Instandhaltung beauftragt die berechtigte Person oder
+   Prüfstelle.
+3. **Nachweis:** Der Prüfbericht wird in DocuWare abgelegt (Aufzeichnung laut
+   Dokumentenliste, 15 Jahre). FOSS führt Prüfdatum, Ergebnis und nächsten
+   Termin.
+4. **Mängel:** Ein Mangel aus dem Prüfbericht wird ein Reparaturauftrag (A4).
+   Bei sicherheitsrelevanten Mängeln wird das Betriebsmittel gesperrt, in FOSS
+   und mit Kennzeichnung am Gerät. Freigabe erst nach Behebung, wenn nötig
+   nach Nachprüfung.
+5. **Vor Ort:** Die Prüfplakette zeigt den nächsten Termin. Ohne gültige
+   Plakette darf das Gerät nicht verwendet werden (Inhalt der
+   Arbeitsplatzunterweisung, 6A-22-12).
+6. **Überwachung:** Eine FOSS-Auswertung der überfälligen Prüfungen ersetzt
+   6F-32-5. Die Einhaltung der Prüftermine wird Kennzahl in A8.
+7. **Welche Einrichtungen und Fristen:** stehen nicht in der VA. Sie kommen aus
+   der Bewertung der Einhaltung von Rechtsvorschriften (IMH 6 Kap. 6.6/6.7)
+   und der Evaluierung. Die VA nennt nur Beispiele.
+8. **Interne Pflichtprüfungen** wie die jährliche Kontrolle der
+   Sicherheitseinrichtungen (bisher 6A-32-1 Punkt 3) laufen im selben Ablauf.
+
+Offen:
+- Zuständigkeit: Vorschlag Teamleitung Instandhaltung (Objekte, Termine,
+  Beauftragung), Produktionsleiter überwacht. Widerspruch IMH 6/IMH 7 damit
+  auflösen.
+- Abgrenzung: Gehören Brandschutzeinrichtungen, PSA gegen Absturz,
+  Firmenfahrzeuge sowie Büro- und IT-Geräte auch in diesen Ablauf, oder
+  bleiben sie bei ihren bisherigen Verantwortlichen?
+- Standort Losenstein: eigene FOSS-Firma (LOSEN), Objekte dort getrennt.
 
 ## Teil C – Werkzeuge
 
