@@ -24,9 +24,12 @@ für Maschinen „an den Werkzeugbau“, MTTR als Planerfüllung beschrieben.
 IMH 7: gültig ist Vers. S (04.11.2026); die Befunde gelten auch dort (geprüft
 30.11.2026, siehe unten).
 
-Vorschlag: neue VA „Instandhaltung von Maschinen, Anlagen und Infrastruktur“
-unter Kap. 6.3 (Nummer vergibt QMB, 6V-3-1 laut Liste frei); ersetzt 6A-32-1,
-6P-32-1b/c/e, 6F-32-1/-3/-5. IMH 6 Kap. 6.3 und IMH 7 Kap. 7.5.1.5 nur Verweis.
+Vorschlag (Stand 30.11.2026, erweitert am 02.12.2026, siehe Abschnitt
+„Werkzeuge und 7V-5-2“): eine neue VA für die Bereitstellung und
+Instandhaltung aller Betriebsmittel, also Maschinen, Anlagen, Infrastruktur und
+Werkzeuge. Die Nummer vergibt der QMB. Sie ersetzt 6A-32-1, 6P-32-1b/c/e,
+6F-32-1/-3/-5 und den Instandhaltungsteil der 7V-5-2. IMH 6 Kap. 6.3 und
+IMH 7 Kap. 7.5.1.5 verweisen nur noch auf sie.
 
 Datenschutz: Konkrete Listen kritischer Anlagen und Schwachstellen ins private
 Repo Kienbacher-intern, nicht hierher.
@@ -72,6 +75,74 @@ IMH 7 Vers. S, Kap. 7.5.1.4 und 7.5.1.5:
   Übersicht 6F-32-5“; Reparatur- und Wartungsaufträge löst der
   Produktionsleiter aus, Werkzeugbau oder Instandhaltung führen sie durch;
   Kennzahl Plandauer der jährlichen Revision je Spritzgussmaschine.
+
+## Werkzeuge und 7V-5-2 (02.12.2026)
+
+**Sicht von Alexander:** Neue Werkzeuge werden fast vollständig extern vergeben.
+Das gehört zur Serienvorbereitung bei der Projekt-/Produkttechnik, dafür kann
+ein eigenes Dokument bleiben. Die Produktion ist dabei Lieferant. Abstrakt
+betrachtet ist ein Werkzeug aber ein Betriebsmittel wie Maschinen und Anlagen.
+Deshalb soll eine VA Instandhaltung und Werkzeugbau gemeinsam regeln und die
+spezifischen Themen in eigenen Abschnitten behandeln.
+
+**Normprüfung (IMS-Graph, Normtexte IATF 16949):** Die Sicht wird bestätigt,
+mit einer Einschränkung.
+- Bestätigt: 8.5.1.5 (TPM) und 8.5.1.6 (Werkzeugmanagement) stehen beide
+  unter 8.5.1 Steuerung der Produktion. 8.5.1.5 d) nennt Werkzeuge ausdrücklich.
+  FAQ 26 und 27 zu 8.5.1.5 sprechen durchgehend von „Werkzeugen und
+  Fertigungseinrichtungen“. Auch die CSR von VW und TRATON verlangen ein
+  gemeinsames System für Einrichtungen und Werkzeuge. Eigene Dokumente fordert
+  die Norm nicht. Im eigenen System ist der Werkzeugbegriff ebenfalls schon
+  abstrakt: 7A-57-1 spricht von „Werkzeug bzw. allgemeiner Betriebsmittel“,
+  FOSS führt Werkzeuge als Betriebsmittel (OBJE/BTRM).
+- Einschränkung: 8.5.1.6 ist ein eigener Normpunkt mit eigenen Forderungen
+  (Kennzeichnung mit Status, Eigentümer und Lagerort; kundeneigene Werkzeuge;
+  Änderungen mit Änderungsstand; Verschleißteile; Überwachung ausgelagerter
+  Arbeiten). Diese Forderungen brauchen einen eigenen Abschnitt. 8.5.1.6 umfasst
+  auch Prüf- und Messmittel. Die liegen nach Festlegung des Nutzers im Q-Bereich,
+  deshalb braucht es dorthin einen Verweis.
+
+**7V-5-2 Vers. H (01.12.2020) gegen die Norm:** Die Einschätzung, dass sie
+nicht mehr zur Norm passt, wird bestätigt. Sie ist nach ISO 9001:2008
+gegliedert (Kap. 7.5) und beschreibt hauptsächlich die interne Herstellung
+neuer Werkzeuge.
+
+| Forderung | 7V-5-2 |
+|---|---|
+| 8.5.1.6 Ressourcen für Entwicklung, Herstellung, Verifizierung | teilweise (Ablaufbild Neuwerkzeug, interne Herstellung, überholt) |
+| a) Instandhaltung/Reparatur, Personal | teilweise (IH-Antrag → IHP-Auftrag im FOSS) |
+| b) Einlagerung und Aufbereitung | teilweise (Formenlager, Konservierung fehlt) |
+| c) Einrichten | nur Zuständigkeit für den Einbau |
+| d) Wechselprogramm Verschleißwerkzeuge | fehlt |
+| e) Änderungen Werkzeugspezifikation mit Änderungsstand | fehlt |
+| f) Werkzeugänderung und Dokumentation | fehlt |
+| g) Kennzeichnung (Ident, Status, Eigentümer, Lagerort) | teilweise (registriert in OBJE/BTRM; Eigentümer, Status Verschrottung fehlen) |
+| kundeneigene Werkzeuge dauerhaft kennzeichnen | fehlt (in IMH 7 und 8F-22-12 geregelt) |
+| Überwachung ausgelagerter Arbeiten | fehlt (bei fast vollständiger Fremdvergabe zentral) |
+| 8.5.1.5 d) Verpackung/Erhaltung von Werkzeugen | fehlt |
+| 8.5.1.5 f), g) Ziele, Kennzahlen, Überprüfung | fehlt |
+| 8.5.1.5 h) vorbeugende Wartung | ja, 5000 Schuss; widerspricht IMH 7 Vers. S (Sperre bei 80 % der Schusszahl) |
+| 8.5.1.5 i), j) vorausschauend, Überholung | fehlt |
+| CSR VW/TRATON: Verlust oder Schaden sofort dem Kunden melden | fehlt (in `WERKZEUGBAU.md` enthalten) |
+
+Der IMS-Graph ordnet der 7V-5-2 nur Abs. 1, a), b), g) von 8.5.1.6 sowie e)
+und h) von 8.5.1.5 zu, alle mit K 0,55–0,65 (KI-Vorschläge, ungeprüft). Dazu
+kommen veraltete Rollen (AV, SF, Gruppenleiter, GLWZB) und die doppelte
+Nummer 7.5.4.3.
+
+**Folge (Vorschlag):**
+- Gemeinsame VA mit drei Teilen: (1) für alle Betriebsmittel: Stammdaten in
+  FOSS, kritische Einrichtungen, Ersatzteile, Ressourcen, Verpackung/Erhaltung,
+  CSR, Ziele und Kennzahlen mit Managementbewertung, vorbeugende und
+  vorausschauende Instandhaltung, Überholung, Störung bis Freigabe nach
+  Eingriff (8.5.1.4); (2) Maschinen, Anlagen, Infrastruktur: gesetzliche
+  Prüfungen, Sensoren, Fremdfirmen; (3) Werkzeuge: die Forderungen aus 8.5.1.6.
+- Neue Werkzeuge: Beschaffung in der Serienvorbereitung (Projekt-/Produkttechnik).
+  Teile davon stehen schon in 7V-3-1, 7A-57-1 und 8F-22-12 (Werkzeugabnahme).
+  Die Schnittstelle zur gemeinsamen VA ist die Übergabe des abgenommenen
+  Werkzeugs in die Betriebsmittelverwaltung.
+- 7V-5-2 wird zurückgezogen. Die Rollen bleiben in der 7V-5-1
+  (`INSTANDHALTUNG.md`, `WERKZEUGBAU.md`), die VA verweist auf sie.
 
 ## Nächster Schritt
 
