@@ -19,7 +19,7 @@ Status je Abschnitt: ⬜ offen · 🔶 in Klärung · ✅ abgestimmt
 | Abschnitt | Status | Inhalt, Bestand, offene Fragen |
 |---|---|---|
 | Ziel | ⬜ | Betriebsmittel stehen in geforderter Menge und Qualität betriebsbereit zur Verfügung. Bestand: 7V-5-2 7.5.1, 6A-32-1. |
-| Geltungsbereich | 🔶 | Welche Betriebsmittelarten? Gilt die VA für beide Standorte? Prüf- und Messmittel ausgenommen (Q-Bereich, IMH 7 Kap. 7.6, 7P-61-x). Neue Werkzeuge bis zur Abnahme ausgenommen (Serienvorbereitung, Projekt-/Produkttechnik). |
+| Geltungsbereich | ✅ | Abgestimmt am 02.12.2026. **Standorte:** Pfarrkirchen und Losenstein; Besonderheiten eines Standorts werden im Text benannt. **Betriebsmittel:** (1) Spritzgussmaschinen mit Peripherie (Trockner, Temperier-, Förder- und Vakuumgeräte, Roboter und Handlinggeräte); (2) Anlagen, Vorrichtungen und Fertigungshilfsmittel in Montage und Endfertigung; (3) Infrastruktur (Gebäude, Druckluft, Kühlwasser, Strom, Heizung und Klima, Krane, Stapler); (4) Maschinen des Werkzeugbaus; (5) Spritzgusswerkzeuge. **Ausgenommen:** Prüf- und Messmittel (Q-Bereich, IMH 7 Kap. 7.6, 7P-61-x); neue Werkzeuge bis zur Abnahme (Serienvorbereitung, Projekt-/Produkttechnik). |
 | Verantwortung und Befugnisse | ⬜ | Verweis auf die Rollen der 7V-5-1: Teamleitung Instandhaltung, Teamleitung Werkzeugbau, Produktionsleiter, Produktionsplanung und -steuerung, Automatisierung, Einsteller/Rüster, Teamleitungen Hauptprozess (Meldung über die Aufgabenliste). |
 
 ## Teil A – Alle Betriebsmittel
